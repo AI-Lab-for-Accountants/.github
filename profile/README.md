@@ -56,3 +56,20 @@ Repo: https://github.com/billkinneycpa/obsidian-ai-starter-vault
 The vault is structure, not content — no client data or tax logic ships in it,
 and its rules keep the practitioner in the approval loop. The licensed
 practitioner always reviews, decides, and signs.
+
+### Agent Bridge
+Built by ALFA member [scotchua](https://github.com/scotchua).
+
+A local bridge that connects Claude and Codex so either assistant can ask the
+other for a review, a second opinion, or help with a bounded task, without you
+copying messages between windows. Guided setup handles the configuration and
+testing, an existing local Ollama model can optionally take routine text work,
+and an optional Agent Room can bring Hermes and Grok into the conversation. The
+bridge runs on your computer and records what was actually sent and returned.
+
+Repo: https://github.com/scotchua/agent-bridge
+
+Agent Bridge is experimental and its setup may change. Consultations still go to
+Claude and Codex through your own accounts, so review its privacy settings
+before any client information passes through it. The licensed practitioner
+always reviews, decides, and signs.
